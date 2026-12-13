@@ -30,6 +30,12 @@ const artists = [
 const music = [
   {
     "channelId": "UCy-t0ff_XWtwnyno05uniyQ",
+    "id": "I6R2rN6-ug8",
+    "title": "최종화 COVER",
+    "artist": "하나사키 시온"
+  },
+  {
+    "channelId": "UCy-t0ff_XWtwnyno05uniyQ",
     "id": "fnD4locuw7E",
     "title": "Happy Halloween COVER",
     "artist": "하나사키 시온"
